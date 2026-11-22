@@ -1,0 +1,29 @@
+- [x] Jogar Pragmata
+- [x] Assitir Dorama
+- [x] Passar anotações do caderno para o digital
+- [x] Voltar escrever as atualizações sobre mim no diario
+- [x] Trabalhar um pouco no P.M
+	- [x] BMC - Sebrae Supernova
+	- [x] Terminar as pesquisas do P.M VCS
+	- [x] Ver progresso do lançamento da v1.0
+- [x] Almoço com anime ou filme
+- [ ] Organizar a experiência atual para avaliar a transição Dev → P.O.
+  - [ ] Listar projetos e experiências relevantes.
+  - [ ] Registrar responsabilidades, decisões e resultados.
+  - [ ] Identificar quais atividades já se aproximam de produto.
+  - [ ] Comparar possibilidades de entrada: P.O, área de produto ou estágio.
+  - [ ] Definir como apresentar essa trajetória.
+  - [ ] Adaptar o LinkedIn.
+  - [ ] Adaptar o currículo.
+  - [ ] Revisar portfólio, blog e GitHub.
+  - [ ] Identificar conhecimentos e experiências que ainda faltam.
+- [x] (opcional) Terminar de escrever sobre o meu dia de hoje e o esperado para amanhã
+- [ ] Escrever uma recapitulação dos ultimos dias no diario de bordo
+- [ ] Retomar estudos de japonês
+- [x] Testar o maximo possivel de como esta o MVP do P.M
+	- [x] Aprender os fluxos manualmente que precisam de teste
+	- [x] Entender e conseguir praticar algo sobre os testes vigente do codigo do P.M
+	- [x] Elaborar um organizaççao melhor e entendmento do tipo e finalidade de cada teste
+- [x] Escutar as criticas ao P.M e fazer anotações sobre elas
+	- [x] Repassar o anotado das criticas para o projeto no Perplexity
+
