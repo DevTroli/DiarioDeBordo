@@ -8,18 +8,18 @@
 	- [x] Ver progresso do lançamento da v1.0
 - [x] Almoço com anime ou filme
 - [ ] Organizar a experiência atual para avaliar a transição Dev → P.O.
-  - [ ] Listar projetos e experiências relevantes.
-  - [ ] Registrar responsabilidades, decisões e resultados.
-  - [ ] Identificar quais atividades já se aproximam de produto.
-  - [ ] Comparar possibilidades de entrada: P.O, área de produto ou estágio.
+  - [x] Listar projetos e experiências relevantes.
+  - [x] Registrar responsabilidades, decisões e resultados.
+  - [x] Identificar quais atividades já se aproximam de produto.
+  - [x] Comparar possibilidades de entrada: P.O, área de produto ou estágio.
   - [ ] Definir como apresentar essa trajetória.
   - [ ] Adaptar o LinkedIn.
   - [ ] Adaptar o currículo.
   - [ ] Revisar portfólio, blog e GitHub.
   - [ ] Identificar conhecimentos e experiências que ainda faltam.
 - [x] (opcional) Terminar de escrever sobre o meu dia de hoje e o esperado para amanhã
-- [ ] Escrever uma recapitulação dos ultimos dias no diario de bordo
-- [ ] Retomar estudos de japonês
+- [x] Escrever uma recapitulação dos ultimos dias no diario de bordo
+- [x] Retomar estudos de japonês
 - [x] Testar o maximo possivel de como esta o MVP do P.M
 	- [x] Aprender os fluxos manualmente que precisam de teste
 	- [x] Entender e conseguir praticar algo sobre os testes vigente do codigo do P.M
